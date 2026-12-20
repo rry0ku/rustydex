@@ -22,7 +22,7 @@ fn main(){
 // The char type is used to store a single character. A char value must be surrounded by single quotes, like 'A' or 'c'
 
 fn main(){
-    let my_grade: char = "B";
+    let my_grade: char = 'B';
     println!("{}", my_grade);
 }
 
